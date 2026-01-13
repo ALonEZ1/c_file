@@ -1,0 +1,6 @@
+Your Name >> PutC 
+Your Age >> 17 
+------------------------ 
+Your Name >> PutD 
+Your Age >> 71 
+------------------------ 
